@@ -1,0 +1,446 @@
+/* ^ global rules */
+*,
+*::after,
+*::before {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+::selection {
+  background-color: #a08245;
+  color: #ffffff;
+}
+::-webkit-scrollbar {
+  background-color: white;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #a08245;
+  border-radius: 5px;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Alegreya", serif;
+}
+a,
+span {
+  display: inline-block;
+}
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+ul {
+  list-style: none;
+}
+.container {
+  width: 85%;
+  margin-inline: auto;
+}
+/* ^ navbar */
+.navbar {
+  background-color: transparent;
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 150px;
+  padding-top: 20px;
+  overflow: hidden;
+  position: relative;
+}
+.navbar ul {
+  display: flex;
+  align-items: center;
+  column-gap: 25px;
+}
+.navbar ul li a {
+  text-transform: capitalize;
+  font-family: "Alegreya", serif;
+  font-size: 20px;
+  color: #ffffff;
+  transition: color 350ms;
+}
+.navbar ul li:hover a {
+  color: #a08245;
+}
+.navbar img {
+  width: 200px;
+  user-select: none;
+  cursor: pointer;
+}
+.navbar i {
+  font-size: 30px;
+  align-self: center;
+  display: none;
+  color: #ffffff;
+}
+/* ^ home */
+.home {
+  background: url("../image/drew-coffman-1872.jpg") center / cover no-repeat;
+  min-height: 100vh;
+}
+.home .container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff00;
+  row-gap: 15px;
+}
+.home .container span {
+  font-size: 1.25rem;
+  color: #ffffff;
+}
+.home .container h1 {
+  font-size: 3.75rem;
+  color: #ffffff;
+}
+.home .container p {
+  font-size: 1.25rem;
+  color: #ffffff;
+  font-family: "Alegreya", serif;
+  max-width: 400px;
+  text-align: center;
+}
+.home .container div.button {
+  display: flex;
+  gap: 30px;
+}
+.home .container div.button a.learn {
+  color: #ffffff;
+  width: 100px;
+  height: 40px;
+  background-color: #a08245;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 350ms, background-color 350ms;
+}
+.home .container div.button a.learn:hover {
+  background-color: #ffffff;
+  color: #a08245;
+}
+.home .container div.button a.cont {
+  color: #ffffff;
+  width: 103px;
+  height: 43px;
+  border: 3px #ffffff solid;
+  background-color: transparent;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 350ms, background-color 350ms;
+}
+.home .container div.button a.cont:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+/* ^ about */
+.about {
+  min-height: 100vh;
+  padding-block: 70px;
+  overflow: hidden;
+}
+.about .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  column-gap: 70px;
+}
+.about .container div.image img {
+  width: 100%;
+}
+.about .container div.text {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+}
+.about .container div.text h2 {
+  font-size: 1.875rem;
+  font-weight: 100;
+}
+.about .container div.text p {
+  font-size: 1.25rem;
+  color: #000000;
+  opacity: 0.5;
+}
+.about .container div.text ul {
+  display: flex;
+  flex-direction: column;
+  row-gap: 50px;
+}
+.about .container div.text ul li {
+  display: flex;
+  column-gap: 15px;
+}
+.about .container div.text ul li span.txt {
+  font-size: 1.25rem;
+  color: #000000;
+  opacity: 0.5;
+  padding-top: 15px;
+}
+.about .container div.text ul li span.sign {
+  width: 50px;
+  height: 50px;
+  border: #0000003b solid 3px;
+  border-radius: 50%;
+  position: relative;
+}
+.about .container div.text ul li i {
+  font-size: 1.25rem;
+  color: #a08245;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+/* ^ offer */
+.offer {
+  padding-block: 70px;
+  overflow: hidden;
+  background-color: #ecebebf3;
+}
+.offer .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 70px;
+}
+.offer .container div.image img {
+  width: 100%;
+}
+.offer .container div.text {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 60px;
+}
+.offer .container div.text h2 {
+  font-size: 1.875rem;
+  font-weight: 100;
+}
+.offer .container div.text p {
+  font-size: 1.25rem;
+  color: #000000;
+  opacity: 0.5;
+}
+/* ^ gallery */
+.gallery {
+  padding-block: 70px;
+}
+.gallery .container div.title {
+  margin-bottom: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+.gallery .container div.title h2 {
+  font-size: 1.875rem;
+  font-weight: 100;
+  margin-bottom: 20px;
+}
+.gallery .container div.title span {
+  font-size: 1.25em;
+  color: #000000;
+  opacity: 0.5;
+}
+.gallery .container div.all-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.gallery .container div.all-cards .card {
+  background-color: #f5deb36c;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 3px -2px 6px 0px #99948a;
+}
+.gallery .container div.all-cards .card img {
+  width: 100%;
+}
+.gallery .container div.all-cards .card .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 10px;
+  gap: 10px;
+  padding-block: 10px;
+}
+.gallery .container div.all-cards .card .content p {
+  text-align: center;
+  color: #000000;
+  opacity: 0.5;
+  font-size: 1rem;
+}
+.gallery .container div.all-cards .card .content h3 {
+  font-size: 1.1875rem;
+}
+/* ^ contact */
+.contact {
+  padding-block: 70px;
+  background-color: #ecebebf3;
+}
+.contact .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+}
+.contact .container .map iframe {
+  width: 100%;
+}
+.contact .container .text {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.contact .container .text h2 {
+  font-size: 1.875rem;
+  font-weight: 100;
+  margin-bottom: 20px;
+}
+.contact .container .text p {
+  font-size: 1.25rem;
+  color: #000000;
+  opacity: 0.5;
+}
+.contact .container .text > span {
+  font-size: 1.25rem;
+  color: #000000;
+  opacity: 0.5;
+}
+.contact .container div.text ul {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+.contact .container div.text ul li {
+  display: flex;
+  column-gap: 15px;
+}
+.contact .container div.text ul li span:nth-of-type(2) {
+  font-size: 1.25rem;
+  color: #000000;
+  opacity: 0.5;
+  padding-top: 15px;
+}
+.contact .container div.text ul li span:nth-of-type(1) {
+  width: 50px;
+  height: 50px;
+  background-color: #a08245;
+  border-radius: 50%;
+  position: relative;
+}
+.contact .container div.text ul li i {
+  font-size: 1.25rem;
+  color: #ffffff;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+/* ^ footer */
+.footer {
+  padding-block: 30px;
+  background-color: #424240;
+}
+.footer .container {
+  min-height: 50vh;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+}
+.footer .container div {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.footer .container div ul {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.footer .container div ul li {
+  display: flex;
+  gap: 10px;
+  position: relative;
+}
+.footer .container div ul li::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #000000;
+  opacity: 0.5;
+  position: absolute;
+  bottom: -10px;
+}
+.footer .container div ul li span {
+  font-size: 1rem;
+  color: black;
+  opacity: 0.5;
+}
+.footer .container div h2 {
+  color: #ffffff;
+  text-transform: capitalize;
+  font-size: 1.5625rem;
+  font-weight: 100;
+}
+.footer .container div:nth-of-type(1) p {
+  font-size: 1.25rem;
+  color: #000000;
+  opacity: 0.5;
+}
+.brand {
+  min-height: 30vh;
+  padding-block: 20px;
+  background-color: #333333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.brand img {
+  width: 300px;
+}
+.brand p {
+  font-size: 0.9375rem;
+  color: #000000;
+  opacity: 0.5;
+}
+.brand ul {
+  display: flex;
+  gap: 20px;
+}
+.brand i {
+  font-size: 20px;
+  color: #a08245;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  transition: color 350ms;
+}
+.brand ul li a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  position: relative;
+  transition: background-color 350ms;
+}
+.brand ul li:hover a,
+.brand ul li:hover a i {
+  background-color: #a08245;
+  color: #ffffff;
+}

@@ -1,0 +1,108 @@
+/* ^ navbar */
+@media (max-width: 867px) {
+  .navbar ul {
+    display: none;
+  }
+  .navbar {
+    padding-inline: 20px;
+  }
+  .navbar i {
+    display: block;
+    cursor: pointer;
+  }
+  :root:has(.navbar i:hover) {
+    .navbar ul {
+      display: flex;
+      position: absolute;
+      flex-direction: column;
+      bottom: -227px;
+      background-color: #565147;
+      width: 100%;
+      row-gap: 20px;
+      padding-block: 10px;
+    }
+    .navbar ul li a {
+      color: #ffffff;
+    }
+    .navbar {
+      overflow: visible;
+    }
+  }
+}
+/* ^ home */
+@media (max-width: 434px) {
+  :root {
+    font-size: 12px;
+  }
+}
+@media (max-width: 300px) {
+  :root {
+    font-size: 1px;
+  }
+}
+/* ^ about */
+@media (max-width: 450px) {
+  :root {
+    font-size: 12px;
+  }
+  .about .container {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+/* ^ offer */
+@media (max-width: 450px) {
+  :root {
+    font-size: 12px;
+  }
+  .offer .container {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+/* ^ gallery */
+@media (max-width: 842px) {
+  .gallery .container div.title {
+    font-size: 12px;
+  }
+}
+@media (max-width: 620px) {
+  .gallery .container div.title {
+    font-size: 10px;
+  }
+}
+@media (max-width: 532px) {
+  .gallery .container div.title {
+    font-size: 9px;
+  }
+}
+@media (max-width: 475px) {
+  .gallery .container div.title {
+    font-size: 8px;
+  }
+}
+@media (max-width: 429px) {
+  .gallery .container div.title {
+    font-size: 7px;
+  }
+}
+@media (max-width: 376px) {
+  .gallery .container div.title {
+    font-size: 6px;
+  }
+  .gallery .container div.title span {
+    opacity: 1;
+  }
+}
+@media (max-width: 300px) {
+  .gallery .container div.all-cards {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+/* ^ contact */
+@media (max-width: 450px) {
+  .contact .container .text p {
+    max-width: 300px;
+  }
+  .contact .container {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+}
